@@ -1,0 +1,8 @@
+apiVersion: kaptain.org/1.39
+metadata:
+  description: "Node pnpm build layerset - composes quality checks and the pnpm build"
+
+spec:
+  layers:
+    - layer-github-flow-strict:[1.4,2.0)
+    - layer-node-pnpm-build:[1.1,2.0)
