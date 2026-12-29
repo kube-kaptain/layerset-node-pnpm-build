@@ -29,7 +29,7 @@ kind: docker-build-dockerfile # Or kubernetes-app-docker-dockerfile or kubernete
 
 spec:
   layers:
-    - layerset-node-pnpm-build:[1.1]
+    - layerset-node-pnpm-build:[1.2]
 
 user-data:
   node-pnpm-build:
